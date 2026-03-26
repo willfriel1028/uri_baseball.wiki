@@ -9,8 +9,8 @@ Stuff+ is a metric used to evaluate the quality of a pitch independent of its re
 
 ### Interpretation:
 - 100 = League Average
-- >100 = Above Average
-- <100 = Below Average
+- > 100 = Above Average
+- < 100 = Below Average
 
 ## Velocity
 Speed of the pitch in mph.
