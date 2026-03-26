@@ -1,1 +1,3 @@
-Welcome to the uri_baseball wiki!
+Project overview
+Purpose
+Quick links to other pages
