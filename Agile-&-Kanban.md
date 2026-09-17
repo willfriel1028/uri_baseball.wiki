@@ -17,9 +17,7 @@
 - **Subtask:** Small, actionable, and granular work items required to complete a specific User Story or Task.
 - **Bug:** A defect or unexpected behavior in the software that needs to be prioritized and resolved.
 
-# Kanban 
-
-[(Link to Kanban Board)](https://github.com/users/anthonymartinez1/projects/2)
+# Kanban
 
 * **Visual Workflow:** Progress is tracked using the project's GitHub Board (located in *Projects*), maintaining clear visibility of work items across stages (`Backlog`, `In Progress`, `In Review`, `Done`).
 * **Column States:**
