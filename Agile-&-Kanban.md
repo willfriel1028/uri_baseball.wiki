@@ -25,7 +25,4 @@
   * **In Progress:** Items actively being worked on. Developers assign themselves and reference the issue number in their local feature branch.
   * **In Review:** Open Pull Requests undergoing peer code review and testing.
   * **Done:** Merged and verified code that satisfies all Definition of Done criteria.
-* **Work in Progress (WIP) Limits:** Restricts the number of active issues permitted in *In Progress* and *In Review* simultaneously to prevent multitasking, resolve bottlenecks quickly, and optimize throughput.
-* **Pull System:** Developers pull new high-priority tasks from the top of the *Backlog* only when current work is completed and capacity opens up.
-* **Explicit Board Policies:** Standardized entry and exit criteria for each column ensure quality control (e.g., mandatory 1+ approved peer review and passing build checks before moving to *Done*).
-* **Continuous Delivery:** Enables steady feature deployment without waiting for fixed sprint release boundaries.
+* **Pull System:** Developers pull new tasks from the *Backlog* only when current work is completed.
