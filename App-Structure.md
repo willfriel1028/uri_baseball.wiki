@@ -8,10 +8,10 @@ The app consists of 3 integral services: GitHub, Streamlit, and Google Sites
   * **Python Files (`.py`):** Define the app logic, algorithms, and interface layouts.
   * **Data Files:** Source datasets from Trackman/TruMedia.
 
-## 2. Streamlit (App Engine & UI)
+## 2. Streamlit
 
 * **Function:** Fetches the code and data directly from the GitHub repository to execute the script(s) and dynamically build the web interface.
 
-## 3. Google Sites (Final Portal/Site)
+## 3. Google Sites
 
 * **Function:** Hosts the end-user website, embedding the live Streamlit UI into site pages for interaction.
