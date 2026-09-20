@@ -15,7 +15,7 @@
 - **Epic:** A large body of work that captures a major feature or requirement. Epics cannot be completed in a single ticket and are broken down into multiple User Stories (e.g., Implementing Pitch+).
 
 
-- **User Story:** A functional feature or requirement written from the end-user's perspective, estimable and deliverable within a single sprint. Follows the format: "As a [user/coach/player], I want [action] so that [benefit]" (e.g., As a coach, I want Stuff+ metrics to be sortable).
+- **User Story:** A functional feature or requirement written from the end-user's perspective, estimable and deliverable within a single sprint. Follows the format: "As a [user/coach/player], I want [action] so that [benefit]" (e.g., As a coach, I want Stuff+ metrics to be filtered by season).
 
 - **Task:** Technical or non-user-facing work required to support user stories or maintain the codebase (e.g., Ensure streamlit apps do not go to sleep).
 
