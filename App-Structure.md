@@ -1,6 +1,7 @@
 # Components
 
-The app consists of 3 integral services: GitHub, Streamlit, and Google Sites
+The app consists of 3 integral services: GitHub, Streamlit, and Google Sites.
+
 ## 1. GitHub Repository
 
 * **Function:** Provides source code/data.
