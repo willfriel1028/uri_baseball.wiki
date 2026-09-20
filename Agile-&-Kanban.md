@@ -2,7 +2,7 @@
 
 - **Incremental Development:** Work is broken down into small, manageable tasks
 - **Continuous Integration & Delivery (CI/CD):** Features, bug fixes, and improvements are integrated frequently through GitHub pull requests to ensure code stability
-- **Team Workflow:** Developers and (potentially) coaches collaborate frequently. Team members can independently create or pick up tasks from the backlog.
+- **Team Workflow:** Developers (and coaches) collaborate frequently. Team members can independently create or pick up tasks from the backlog.
 - **Standup:** Quick check-ins to discuss progress, plan for the week, and to talk about any blockers
 - **Review:** Showcase completed work and gather feedback from team members.
 - **Retrospective:** Reflect on team processes and identify concrete actions for continuous improvement.
