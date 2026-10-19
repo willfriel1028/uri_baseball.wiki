@@ -12,6 +12,12 @@ pip install -r requirements.txt
 
 ## Branching
 
+Go to the main branch (if not already)
+
+```bash
+git checkout main
+```
+
 Confirm that main is up to date
 
 ```bash
