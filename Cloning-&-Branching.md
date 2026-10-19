@@ -62,7 +62,7 @@ git pull origin main
 Switch back to your working feature branch
 
 ```bash
-git checkout <your-branch-name>
+git checkout <branch-name>
 ```
 
 Merge the updated main branch into your feature branch
